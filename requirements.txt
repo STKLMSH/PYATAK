@@ -1,0 +1,5 @@
+discord.py == 2.7.1
+aiosqlite == 0.22.1
+Pillow == 12.3.0
+python-dotenv == 1.2.3
+tzdata == 2026.6
