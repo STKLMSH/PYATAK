@@ -1,0 +1,14 @@
+services:
+  bot:
+    image: pyatak:${PYATAK_TAG:-latest}
+    restart: unless-stopped
+    env_file: .env
+    volumes:
+      - games:/app/state
+    healthcheck:
+      test: ["CMD", "test", "-f", "/tmp/pyatak-ready"]
+      interval: 5s
+      timeout: 3s
+      retries: 15
+volumes:
+  games:
